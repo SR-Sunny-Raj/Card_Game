@@ -1,0 +1,10 @@
+[build]
+  publish = "pages"
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/playGame"
+  to = "/.netlify/functions/playGame"
+  status = 200

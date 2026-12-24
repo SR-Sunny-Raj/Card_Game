@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "pages",
+  "rewrites": [
+    {
+      "source": "/playGame",
+      "destination": "/api/playGame"
+    }
+  ]
+}
