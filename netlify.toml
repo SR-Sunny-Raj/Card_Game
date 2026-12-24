@@ -8,3 +8,8 @@
   from = "/playGame"
   to = "/.netlify/functions/playGame"
   status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "script-src 'self'"
